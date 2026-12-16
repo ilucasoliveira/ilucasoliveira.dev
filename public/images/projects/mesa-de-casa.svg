@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, sans-serif" fill="#ecf0fb">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#aab3c7"/></marker></defs>
+<rect width="800" height="500" fill="#0f1424"/>
+<g transform="translate(48 34)">
+  <text font-weight="bold" font-size="20" letter-spacing="1.5">MESA DE CASA<tspan fill="#aab3c7" font-weight="400" font-size="15"> / MICROFRONTENDS</tspan></text>
+  <text y="30" fill="#f2b544" font-size="12" font-weight="bold" letter-spacing="2.4">TRÊS APLICAÇÕES REACT INDEPENDENTES</text>
+</g>
+<rect x="250" y="115" width="300" height="110" rx="10" fill="#171d33" stroke="#6ec5b8" stroke-width="2"/>
+<text x="266" y="145" fill="#6ec5b8" font-size="17" font-weight="bold">Container :3000</text>
+<text x="266" y="169" fill="#aab3c7" font-size="14">compõe a tela com</text>
+<text x="266" y="190" fill="#aab3c7" font-size="14">React.lazy e Suspense</text>
+<rect x="48" y="300" width="300" height="130" rx="10" fill="#171d33" stroke="#f2b544" stroke-width="2"/>
+<text x="64" y="330" fill="#f2b544" font-size="17" font-weight="bold">Cardápio :3001</text>
+<text x="64" y="354" fill="#aab3c7" font-size="14">lista os pratos</text>
+<text x="64" y="375" fill="#aab3c7" font-size="14">emite a seleção</text>
+<rect x="452" y="300" width="300" height="130" rx="10" fill="#171d33" stroke="#7aa7ff" stroke-width="2"/>
+<text x="468" y="330" fill="#7aa7ff" font-size="17" font-weight="bold">Pedido :3002</text>
+<text x="468" y="354" fill="#aab3c7" font-size="14">agrupa as porcoes</text>
+<text x="468" y="375" fill="#aab3c7" font-size="14">calcula o total em reais</text>
+<line x1="330" y1="229" x2="230" y2="296" stroke="#aab3c7" stroke-width="2" marker-end="url(#a)"/><text x="250" y="262" text-anchor="middle" fill="#aab3c7" font-size="13" font-family="monospace">remoteEntry.js</text>
+<line x1="470" y1="229" x2="570" y2="296" stroke="#aab3c7" stroke-width="2" marker-end="url(#a)"/><text x="560" y="262" text-anchor="middle" fill="#aab3c7" font-size="13" font-family="monospace">remoteEntry.js</text>
+<line x1="348" y1="365" x2="448" y2="365" stroke="#aab3c7" stroke-width="2" marker-end="url(#a)"/><text x="398" y="352" text-anchor="middle" fill="#aab3c7" font-size="13" font-family="monospace">CustomEvent</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-full-stack-ebac",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Portfólio de Lucas de Oliveira, desenvolvedor full stack com foco em back-end Python",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.562.0",
+    "@fontsource-variable/manrope": "^5.2.5",
+    "@fontsource-variable/jetbrains-mono": "^5.2.5"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0",
+    "@vitejs/plugin-react": "^5.1.1"
+  }
+}

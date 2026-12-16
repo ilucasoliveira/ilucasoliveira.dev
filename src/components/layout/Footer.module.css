@@ -1,0 +1,2 @@
+.footer { width: var(--wrap); margin: auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding-block: 26px; border-top: 1px solid var(--line); font-size: .875rem; font-weight: 600; color: var(--secondary); }
+.footer a:hover { text-decoration: underline var(--accent) 2px; text-underline-offset: 6px; }

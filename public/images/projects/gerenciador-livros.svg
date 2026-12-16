@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, sans-serif" fill="#ecf0fb">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#aab3c7"/></marker></defs>
+<rect width="800" height="500" fill="#0f1424"/>
+<g transform="translate(48 34)">
+  <text font-weight="bold" font-size="20" letter-spacing="1.5">GERENCIADOR DE LIVROS<tspan fill="#aab3c7" font-weight="400" font-size="15"> / API</tspan></text>
+  <text y="30" fill="#f2b544" font-size="12" font-weight="bold" letter-spacing="2.4">DEZ CONTAINERS NO DOCKER COMPOSE</text>
+</g>
+<rect x="48" y="120" width="128" height="120" rx="10" fill="#171d33" stroke="#6ec5b8" stroke-width="2"/>
+<text x="64" y="150" fill="#6ec5b8" font-size="17" font-weight="bold">API</text>
+<text x="64" y="174" fill="#aab3c7" font-size="14">FastAPI</text>
+<text x="64" y="195" fill="#aab3c7" font-size="14">CRUD async</text>
+<rect x="192" y="120" width="128" height="120" rx="10" fill="#171d33" stroke="#c29bff" stroke-width="2"/>
+<text x="208" y="150" fill="#c29bff" font-size="17" font-weight="bold">PostgreSQL</text>
+<text x="208" y="174" fill="#aab3c7" font-size="14">dados dos</text>
+<text x="208" y="195" fill="#aab3c7" font-size="14">livros</text>
+<rect x="336" y="120" width="128" height="120" rx="10" fill="#171d33" stroke="#ff7a6b" stroke-width="2"/>
+<text x="352" y="150" fill="#ff7a6b" font-size="17" font-weight="bold">Redis</text>
+<text x="352" y="174" fill="#aab3c7" font-size="14">cache e</text>
+<text x="352" y="195" fill="#aab3c7" font-size="14">broker</text>
+<rect x="480" y="120" width="128" height="120" rx="10" fill="#171d33" stroke="#f2b544" stroke-width="2"/>
+<text x="496" y="150" fill="#f2b544" font-size="17" font-weight="bold">Celery</text>
+<text x="496" y="174" fill="#aab3c7" font-size="14">tarefas em</text>
+<text x="496" y="195" fill="#aab3c7" font-size="14">background</text>
+<rect x="624" y="120" width="128" height="120" rx="10" fill="#171d33" stroke="#7aa7ff" stroke-width="2"/>
+<text x="640" y="150" fill="#7aa7ff" font-size="17" font-weight="bold">Kafka</text>
+<text x="640" y="174" fill="#aab3c7" font-size="14">eventos de</text>
+<text x="640" y="195" fill="#aab3c7" font-size="14">criação</text>
+<rect x="48" y="280" width="128" height="120" rx="10" fill="#171d33" stroke="#7aa7ff" stroke-width="2"/>
+<text x="64" y="310" fill="#7aa7ff" font-size="17" font-weight="bold">ZooKeeper</text>
+<text x="64" y="334" fill="#aab3c7" font-size="14">coordena</text>
+<text x="64" y="355" fill="#aab3c7" font-size="14">o Kafka</text>
+<rect x="192" y="280" width="128" height="120" rx="10" fill="#171d33" stroke="#7aa7ff" stroke-width="2"/>
+<text x="208" y="310" fill="#7aa7ff" font-size="17" font-weight="bold">Kafka UI</text>
+<text x="208" y="334" fill="#aab3c7" font-size="14">inspeciona</text>
+<text x="208" y="355" fill="#aab3c7" font-size="14">os tópicos</text>
+<rect x="336" y="280" width="128" height="120" rx="10" fill="#171d33" stroke="#f2b544" stroke-width="2"/>
+<text x="352" y="310" fill="#f2b544" font-size="17" font-weight="bold">Logstash</text>
+<text x="352" y="334" fill="#aab3c7" font-size="14">lê os logs</text>
+<text x="352" y="355" fill="#aab3c7" font-size="14">em JSON</text>
+<rect x="480" y="280" width="128" height="120" rx="10" fill="#171d33" stroke="#f2b544" stroke-width="2"/>
+<text x="496" y="310" fill="#f2b544" font-size="17" font-weight="bold">Elastic</text>
+<text x="496" y="334" fill="#aab3c7" font-size="14">indexa</text>
+<text x="496" y="355" fill="#aab3c7" font-size="14">os logs</text>
+<rect x="624" y="280" width="128" height="120" rx="10" fill="#171d33" stroke="#f2b544" stroke-width="2"/>
+<text x="640" y="310" fill="#f2b544" font-size="17" font-weight="bold">Kibana</text>
+<text x="640" y="334" fill="#aab3c7" font-size="14">consulta</text>
+<text x="640" y="355" fill="#aab3c7" font-size="14">os logs</text>
+</svg>

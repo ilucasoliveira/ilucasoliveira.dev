@@ -1,0 +1,67 @@
+/* Fontes servidas pelo próprio site (Fontsource), sem depender do Google Fonts. */
+@font-face {
+  font-family: Manrope;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-weight: 100 800;
+  font-display: swap;
+  src: url('@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+}
+
+/* Cores e medidas do tema claro. O tema escuro troca só as variáveis. */
+:root {
+  --paper: #faf9f6;
+  --ink: #191917;
+  --secondary: #56564f;
+  --line: #deded7;
+  --muted: #efeee9;
+  --accent: #fb5326;
+  --accent-strong: #c73a12;
+  --ok: #1d7a4a;
+  --ok-bg: #e3f3ea;
+  --danger: #b3261e;
+  --wrap: min(88%, 1180px);
+  --mono: 'JetBrains Mono', monospace;
+  font-family: Manrope, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+:root[data-theme='escuro'] {
+  color-scheme: dark;
+  --paper: #171716;
+  --ink: #faf9f6;
+  --secondary: #c0bfb9;
+  --line: #393936;
+  --muted: #262624;
+  --accent: #ff7547;
+  --accent-strong: #ff8a62;
+  --ok: #6fd39c;
+  --ok-bg: #173324;
+  --danger: #ff8a80;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, h4, p, ul, ol, dl { margin: 0; }
+body { background: var(--paper); }
+a { text-decoration: none; color: inherit; }
+button { padding: 0; border: none; color: inherit; font: inherit; background: transparent; cursor: pointer; }
+button, a { -webkit-tap-highlight-color: transparent; transition: background-color .18s, color .18s, border-color .18s, transform .18s, box-shadow .18s; }
+svg, img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+::selection { background: #ffb59c; color: #161616; }
+body:has(dialog[open]) { overflow: hidden; }
+
+@media (max-width: 720px) {
+  :root { --wrap: 90%; scroll-padding-top: 70px; }
+}
+/* Quem pede menos movimento no sistema não vê rolagem suave nem animações. */
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}

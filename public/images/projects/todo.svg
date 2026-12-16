@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, sans-serif" fill="#ecf0fb">
+ <rect width="800" height="500" fill="#0f1424"/>
+ <g transform="translate(78 37)">
+  <rect width="30" height="30" fill="#f2b544"/>
+  <path d="M6 15l6 6L24 9" fill="none" stroke="#0f1424" stroke-width="4"/>
+  <text x="43" y="22" font-weight="bold" font-size="20" letter-spacing="2">TODO<tspan fill="#aab3c7" font-weight="400" font-size="16"> / REACT</tspan></text>
+  <text y="87" fill="#f2b544" font-size="13" font-weight="bold" letter-spacing="2.5">MENOS RUÍDO. MAIS FOCO.</text>
+  <g font-weight="bold" letter-spacing="-3" font-size="64">
+    <text y="156">Uma tarefa</text>
+    <text y="221" fill="#6ec5b8">de cada vez.</text>
+  </g>
+  <text y="263" fill="#aab3c7" font-size="20">Organize suas ideias. Dê o próximo passo.</text>
+  <g transform="translate(0 299)">
+    <path d="M0 0H644V118H0ZM214 0V118M430 0V118" fill="#171d33" stroke="#394262" stroke-width="2"/>
+    <g fill="#bfc6d6" font-size="16"><text x="22" y="36">Total</text><text x="237" y="36">Pendentes</text><text x="453" y="36">Concluídas</text></g>
+    <g font-size="40" font-weight="bold"><text x="22" y="88">6</text><text x="237" y="88" fill="#f2b544">2</text><text x="453" y="88" fill="#6ec5b8">4</text></g>
+    <path d="M0 115H430" stroke-width="8" stroke="#6ec5b8"/>
+  </g>
+ </g>
+</svg>
