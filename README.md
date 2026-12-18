@@ -46,8 +46,8 @@ Também tem versão em inglês, tema claro e escuro (a escolha fica salva no nav
 Precisa de Node.js 22.12 ou superior e npm.
 
 ```sh
-git clone https://github.com/ilucasoliveira/portfolio-full-stack-ebac.git
-cd portfolio-full-stack-ebac
+git clone https://github.com/ilucasoliveira/ilucasoliveira.dev.git
+cd ilucasoliveira.dev
 npm ci
 npm run dev
 ```
