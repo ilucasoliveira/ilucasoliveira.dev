@@ -2,6 +2,11 @@
 .group { padding: 22px; border: 1px solid var(--line); border-radius: 14px; }
 .group h3 { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; letter-spacing: -.035em; margin-bottom: 16px; }
 .group h3 svg { width: 24px; color: var(--accent); }
+/* Cada habilidade é um link para o projeto onde ela aparece. */
+.skills { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; padding: 0; margin: 0; }
+.skills a { display: block; padding: 8px 12px; border-radius: 5px; background: var(--muted); color: var(--ink); font: 500 .88rem var(--mono); text-decoration: underline transparent 2px; text-underline-offset: 4px; }
+.skills a:hover { text-decoration-color: var(--accent); }
+.note { margin-top: 14px; font-size: .92rem; line-height: 1.55; color: var(--secondary); font-weight: 500; }
 .subtitle { margin: clamp(40px, 5vw, 60px) 0 20px; font: 600 .82rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--secondary); display: flex; align-items: center; gap: 12px; }
 .subtitle::before { content: ''; width: 28px; height: 3px; background: var(--accent); }
 .strengths { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }

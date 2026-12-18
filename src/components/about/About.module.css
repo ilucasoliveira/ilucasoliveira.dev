@@ -1,15 +1,16 @@
 .about { padding-bottom: clamp(56px, 6vw, 88px); }
-.hero { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 24px; padding-block: clamp(52px, 5vw, 80px) clamp(44px, 4vw, 64px); }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 24px; padding-block: clamp(32px, 4vw, 64px) clamp(40px, 4vw, 60px); }
 
 .status { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border-radius: 30px; background: var(--ok-bg); color: var(--ok); font: 600 .82rem var(--mono); letter-spacing: .03em; }
 .status::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 25%, transparent); }
-.intro h1 { margin: 22px 0 14px -.048em; font-weight: 800; font-size: clamp(4.6rem, 7.6vw, 7rem); line-height: .94; letter-spacing: -.061em; }
+/* Nome menor que antes, para as provas caberem na primeira tela de um notebook (1366x768). */
+.intro h1 { margin: 18px 0 12px -.048em; font-weight: 800; font-size: clamp(3rem, 5.2vw, 4.75rem); line-height: 1; letter-spacing: -.058em; }
 .intro h1 span { color: var(--accent); }
 .role { display: flex; align-items: center; gap: 13px; font: 600 .95rem/1.4 var(--mono); letter-spacing: .02em; }
 .role::before { content: ''; flex: 0 0 32px; height: 3px; background: var(--accent); }
-.bio { margin-top: 20px; max-width: 34em; font-size: clamp(1.05rem, 1.3vw, 1.16rem); color: var(--secondary); font-weight: 500; line-height: 1.7; }
+.bio { margin-top: 16px; max-width: 34em; font-size: clamp(1.05rem, 1.3vw, 1.16rem); color: var(--secondary); font-weight: 500; line-height: 1.7; }
 
-.actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+.actions { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; }
 .actions a { display: flex; align-items: center; gap: 9px; height: 52px; padding: 0 26px; border-radius: 9px; font-weight: 750; }
 .actions svg { width: 19px; }
 .cta { background: var(--ink); color: var(--paper); }
@@ -17,7 +18,14 @@
 .secondary { border: 1.5px solid var(--ink); }
 .secondary:hover { color: var(--accent); border-color: var(--accent); }
 
-.social { list-style: none; padding: 0; margin-top: 22px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+/* Provas clicáveis logo abaixo dos botões. */
+.proofs { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.proofs a { display: flex; flex-direction: column; gap: 5px; height: 100%; padding: 11px 13px; border: 1px solid var(--line); border-radius: 10px; font-weight: 650; font-size: .88rem; line-height: 1.4; }
+.proofs a:hover { border-color: var(--ink); }
+.proofs small { display: flex; align-items: center; gap: 4px; font: 700 .7rem var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--accent-strong); }
+.proofs svg { width: 14px; height: 14px; }
+
+.social { list-style: none; padding: 0; margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .social a { display: flex; align-items: center; gap: 8px; padding-block: 8px; font-weight: 650; font-size: .95rem; color: var(--secondary); overflow-wrap: anywhere; }
 .social a:hover { color: var(--ink); text-decoration: underline var(--accent) 2px; text-underline-offset: 5px; }
 .social svg { width: 18px; flex-shrink: 0; }
@@ -29,7 +37,7 @@
 .rays { position: absolute; top: -9%; right: -22%; width: 23%; fill: none; stroke: var(--accent); stroke-linecap: round; stroke-width: 6px; transform: rotate(6deg); }
 .stamp { display: grid; place-items: center; position: absolute; width: 36%; aspect-ratio: 1; bottom: 3%; left: -21%; border-radius: 50%; color: #161613; background: var(--accent); transform: rotate(-16deg); }
 .stamp svg:first-child { width: 100%; position: absolute; transform: rotate(8deg); }
-.stamp text { font: 800 12px var(--mono); letter-spacing: 2.6px; fill: currentColor; }
+.stamp text { font: 800 11px var(--mono); letter-spacing: 1.4px; fill: currentColor; }
 .stamp svg:last-child { width: 40%; height: auto; }
 
 /* Fatos rápidos: o que o recrutador confere antes de rolar a página. */
@@ -39,7 +47,7 @@
 .facts dt { font: 600 .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--secondary); }
 .facts dd { margin: 8px 0 0; font-weight: 700; font-size: 1.02rem; line-height: 1.4; }
 
-.path { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(28px, 5vw, 72px); margin-top: clamp(44px, 5vw, 64px); }
+.path { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(28px, 5vw, 72px); }
 .timeline h3 { display: flex; align-items: center; gap: 10px; font-size: 1.35rem; letter-spacing: -.04em; margin-bottom: 18px; }
 .timeline h3 svg { color: var(--accent); width: 24px; }
 .timeline ol { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); }
@@ -50,17 +58,26 @@
 .timeline p + p { margin-top: 8px; }
 .period { font: 600 .8rem var(--mono); color: var(--ink) !important; }
 .place { font-weight: 650 !important; }
+.tools { font: 500 .8rem var(--mono) !important; }
 
+/* Entre 1000 e 1440 px a foto fica menor, para o texto do topo ter espaço. */
+@media (min-width: 1001px) and (max-width: 1440px) {
+  .art { width: min(64%, 280px); }
+}
+/* Até 1000 px o topo vira uma coluna só: texto primeiro, foto depois. */
 @media (max-width: 1000px) {
+  .hero { grid-template-columns: 1fr; gap: 52px; }
+  .art { width: min(66%, 290px); }
   .facts { grid-template-columns: repeat(2, 1fr); }
   .facts div:nth-child(3) { border-left: 0; }
   .facts div:nth-child(n + 3) { border-top: 1px solid var(--line); }
 }
 @media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; gap: 52px; }
-  .art { width: min(66%, 290px); }
-  .intro h1 { font-size: clamp(3.6rem, 16vw, 5.6rem); }
+  .intro h1 { font-size: clamp(2.9rem, 13vw, 4.4rem); }
   .path { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .proofs { grid-template-columns: 1fr; }
 }
 @media (max-width: 460px) {
   .facts { grid-template-columns: 1fr; }

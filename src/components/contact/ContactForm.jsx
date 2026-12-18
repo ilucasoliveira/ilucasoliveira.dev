@@ -1,15 +1,38 @@
 import { useState } from 'react'
 import { Send } from 'lucide-react'
 import { contacts } from '../../data/profile'
+import { lang } from '../../i18n'
 import styles from './Contact.module.css'
 
 const empty = { name: '', email: '', message: '' }
 
+// Textos do formulário nas duas línguas.
+const text = {
+  pt: {
+    name: 'Nome', email: 'Seu e-mail', message: 'Mensagem', send: 'Enviar mensagem',
+    nameError: 'Escreva seu nome.',
+    emailError: 'Escreva um e-mail válido, como nome@empresa.com.',
+    messageError: 'Escreva uma mensagem com pelo menos 10 caracteres.',
+    subject: 'Contato pelo portfólio: ',
+    sent: 'Abri seu aplicativo de e-mail com a mensagem pronta. É só confirmar o envio por lá.',
+    hint: 'Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta.',
+  },
+  en: {
+    name: 'Name', email: 'Your email', message: 'Message', send: 'Send message',
+    nameError: 'Please write your name.',
+    emailError: 'Please write a valid email, like name@company.com.',
+    messageError: 'Please write a message with at least 10 characters.',
+    subject: 'Portfolio contact: ',
+    sent: 'Your email app opened with the message ready. Just confirm sending it there.',
+    hint: 'When you send, your email app opens with the message ready.',
+  },
+}[lang]
+
 // Regras de validação. Cada função devolve a mensagem de erro ou ''.
 const rules = {
-  name: value => (value.trim().length < 2 ? 'Escreva seu nome.' : ''),
-  email: value => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim()) ? '' : 'Escreva um e-mail válido, como nome@empresa.com.'),
-  message: value => (value.trim().length < 10 ? 'Escreva uma mensagem com pelo menos 10 caracteres.' : ''),
+  name: value => (value.trim().length < 2 ? text.nameError : ''),
+  email: value => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim()) ? '' : text.emailError),
+  message: value => (value.trim().length < 10 ? text.messageError : ''),
 }
 
 function validate(values) {
@@ -39,7 +62,7 @@ export default function ContactForm() {
       event.currentTarget.elements[firstError].focus()
       return
     }
-    const subject = 'Contato pelo portfólio: ' + values.name.trim()
+    const subject = text.subject + values.name.trim()
     const body = values.message.trim() + '\n\n' + values.name.trim() + '\n' + values.email.trim()
     window.location.href = 'mailto:' + contacts.email
       + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body)
@@ -66,14 +89,12 @@ export default function ContactForm() {
 
   return (
     <form className={styles.form} onSubmit={handleSubmit} noValidate>
-      {renderField({ name: 'name', label: 'Nome', autoComplete: 'name' })}
-      {renderField({ name: 'email', label: 'Seu e-mail', type: 'email', autoComplete: 'email' })}
-      {renderField({ name: 'message', label: 'Mensagem', multiline: true })}
-      <button type="submit" className={styles.submit}><Send aria-hidden="true" /> Enviar mensagem</button>
+      {renderField({ name: 'name', label: text.name, autoComplete: 'name' })}
+      {renderField({ name: 'email', label: text.email, type: 'email', autoComplete: 'email' })}
+      {renderField({ name: 'message', label: text.message, multiline: true })}
+      <button type="submit" className={styles.submit}><Send aria-hidden="true" /> {text.send}</button>
       <p className={styles.hint} role="status">
-        {sent
-          ? 'Abri seu aplicativo de e-mail com a mensagem pronta. É só confirmar o envio por lá.'
-          : 'Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta.'}
+        {sent ? text.sent : text.hint}
       </p>
     </form>
   )

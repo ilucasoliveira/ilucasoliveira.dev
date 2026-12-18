@@ -1,12 +1,14 @@
-import { Briefcase, CodeXml, FileText, Github, GraduationCap, Linkedin, Mail, MapPin } from 'lucide-react'
-import { contacts, education, experience, profile, quickFacts } from '../../data/profile'
+import { ArrowUpRight, CodeXml, FileText, Github, Linkedin, Mail, MapPin } from 'lucide-react'
+import { contacts, profile, proofs, quickFacts } from '../../data/profile'
+import { asset } from '../../i18n'
+import { ui } from '../../i18n/ui'
 import styles from './About.module.css'
 
 function Portrait() {
   return (
     <div className={styles.art}>
       <div className={styles.frame}>
-        <img src={profile.photo} width="600" height="800" alt={'Foto de ' + profile.name} />
+        <img src={asset(profile.photo)} width="600" height="800" alt={ui.photoOf + profile.name} />
         <div className={styles.location}><MapPin size={16} aria-hidden="true" /> {profile.location}</div>
       </div>
       <svg className={styles.rays} viewBox="0 0 92 95" aria-hidden="true">
@@ -15,29 +17,10 @@ function Portrait() {
       <div className={styles.stamp} aria-hidden="true">
         <svg viewBox="0 0 120 120">
           <defs><path id="circle" d="M60,60 m-43,0a43,43 0 1,1 86,0a43,43 0 1,1 -86,0" /></defs>
-          <text><textPath href="#circle" textLength="269">BACK-END ✳ FRONT-END ✳ </textPath></text>
+          <text><textPath href="#circle" textLength="269">PYTHON ✳ APIs ✳ BACK-END ✳ </textPath></text>
         </svg>
         <CodeXml size={46} strokeWidth={2.2} />
       </div>
-    </div>
-  )
-}
-
-// Um bloco da trajetória (experiência ou formação). Reaproveitado pelas duas listas.
-function Timeline({ title, icon: Icon, items }) {
-  return (
-    <div className={styles.timeline}>
-      <h3><Icon aria-hidden="true" /> {title}</h3>
-      <ol>
-        {items.map(item => (
-          <li key={item.title + item.place}>
-            <p className={styles.period}>{item.period}</p>
-            <h4>{item.title}</h4>
-            <p className={styles.place}>{item.place}</p>
-            {item.text && <p>{item.text}</p>}
-          </li>
-        ))}
-      </ol>
     </div>
   )
 }
@@ -52,12 +35,25 @@ export default function About() {
           <p className={styles.role}>{profile.role}</p>
           <p className={styles.bio}>{profile.summary}</p>
           <div className={styles.actions}>
-            <a className={styles.cta} href="#projetos">Ver projetos</a>
+            <a className={styles.cta} href="#projetos">{ui.seeProjects}</a>
             <a className={styles.secondary} href={contacts.cv} target="_blank" rel="noreferrer">
-              <FileText aria-hidden="true" /> Currículo em PDF
+              <FileText aria-hidden="true" /> {ui.cvPdf}
             </a>
           </div>
-          <ul className={styles.social} aria-label="Contato">
+
+          {/* Provas clicáveis: dá para conferir o trabalho sem rolar a página. */}
+          <ul className={styles.proofs} aria-label={ui.proofs}>
+            {proofs.map(({ label, text, href }) => (
+              <li key={href}>
+                <a href={href} target="_blank" rel="noreferrer">
+                  <small>{label} <ArrowUpRight aria-hidden="true" /></small>
+                  {text}
+                </a>
+              </li>
+            ))}
+          </ul>
+
+          <ul className={styles.social} aria-label={ui.contact}>
             <li><a href={'mailto:' + contacts.email}><Mail aria-hidden="true" /> {contacts.email}</a></li>
             <li><a href={contacts.linkedin} target="_blank" rel="noreferrer"><Linkedin aria-hidden="true" /> LinkedIn</a></li>
             <li><a href={contacts.github} target="_blank" rel="noreferrer"><Github aria-hidden="true" /> GitHub</a></li>
@@ -71,11 +67,6 @@ export default function About() {
           <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
         ))}
       </dl>
-
-      <div className={styles.path}>
-        <Timeline title="Experiência" icon={Briefcase} items={experience} />
-        <Timeline title="Formação" icon={GraduationCap} items={education} />
-      </div>
     </section>
   )
 }
