@@ -3,7 +3,7 @@ import { localize } from '../i18n'
 // Projetos exibidos no portfólio.
 //
 // Formato de cada projeto:
-//   group       'destaque' (os 3 primeiros), 'backend' (mais projetos de back-end)
+//   group       'destaque' (os 4 primeiros), 'backend' (mais projetos de back-end)
 //               ou 'frontend' (projetos de front-end do curso, num grupo fechado)
 //   origin      'pessoal' ou 'curso' (EBAC)
 //   summary     uma frase: o que o projeto faz
@@ -108,6 +108,45 @@ export const projects = localize([
     ],
     images: [
       { src: './images/projects/mysoundprint-arquitetura.webp', alt: { pt: 'Arquitetura do MySoundPrint: GitHub Actions e o React na Vercel chamam a API FastAPI no Render, que lê a API do Spotify e usa PostgreSQL e Redis', en: 'MySoundPrint architecture: GitHub Actions and the React app on Vercel call the FastAPI API on Render, which reads the Spotify API and uses PostgreSQL and Redis' }, caption: { pt: 'Diagrama da arquitetura', en: 'Architecture diagram' } },
+    ],
+  },
+  {
+    id: 'traceverdict',
+    group: 'destaque',
+    origin: 'pessoal',
+    area: 'Back-end',
+    title: 'TraceVerdict',
+    badges: [{ pt: 'Código aberto', en: 'Open source' }, { pt: 'Sem chave de API', en: 'No API key' }],
+    summary: {
+      pt: 'Teste de regressão para agentes de IA que usam ferramentas: julga cada execução pelo estado que ficou no banco de dados, não pelo que o agente diz que fez.',
+      en: 'A regression harness for AI agents that use tools: it judges each run by the state left in the database, not by what the agent says it did.',
+    },
+    metrics: [
+      { value: '40', label: { pt: 'cenários com falhas injetadas', en: 'scenarios with injected faults' } },
+      { value: '5', label: { pt: 'invariantes verificados no banco', en: 'invariants checked in the database' } },
+      { value: '500', label: { pt: 'testes automatizados', en: 'automated tests' } },
+    ],
+    metricsDate: { pt: 'Números de dez/2026.', en: 'Numbers as of Dec 2026.' },
+    decisions: [
+      {
+        pt: 'O veredito vem do banco, não da resposta: um verificador lê a agenda por uma conexão só de leitura, confere 5 invariantes e não compartilha código com os agentes.',
+        en: 'The verdict comes from the database, not the reply: a verifier reads the calendar through a read-only connection, checks 5 invariants and shares no code with the agents.',
+      },
+      {
+        pt: 'A falha encolhe e viaja: reduce tira chamadas enquanto os mesmos invariantes continuam quebrados, e package gera um zip que quem revisa o PR consegue reproduzir.',
+        en: 'A failure shrinks and travels: reduce drops calls while the same invariants still break, and package writes a zip that a pull request reviewer can replay.',
+      },
+      {
+        pt: 'Roda local, sem chave de API: modelo no Ollama, servidor MCP por stdio, spans de OpenTelemetry e lotes no PostgreSQL com vários workers.',
+        en: 'Runs locally with no API key: a model in Ollama, an MCP server over stdio, OpenTelemetry spans and PostgreSQL batches with several workers.',
+      },
+    ],
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'SQLite', 'Docker', 'MCP', 'OpenTelemetry', 'GitHub Actions'],
+    links: [
+      { type: 'code', label: { pt: 'Ver o código', en: 'View the code' }, href: gh + 'trace-verdict' },
+    ],
+    images: [
+      { src: './images/projects/traceverdict.svg', alt: { pt: 'Fluxo: o cenário alimenta o cliente, que chama a agenda simulada em SQLite; o verificador lê o estado da agenda e grava o veredito no trace, que pode ser repetido, reduzido e empacotado', en: 'Flow: the scenario feeds the client, which calls the simulated SQLite calendar; the verifier reads the calendar state and writes the verdict to the trace, which can be replayed, reduced and packaged' }, caption: { pt: 'Ilustração do fluxo, feita a partir do código', en: 'Flow illustration, drawn from the code' } },
     ],
   },
   {
