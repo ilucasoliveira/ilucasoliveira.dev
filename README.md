@@ -1,49 +1,50 @@
-# Lucas de Oliveira | Portfólio
+# Lucas de Oliveira | Portfolio
 
-Portfólio em React feito no curso Full Stack Python da EBAC. Mostra quem eu sou como desenvolvedor back-end Python, os projetos que mais representam o meu trabalho, a minha trajetória, as tecnologias que uso e um jeito rápido de falar comigo.
+A React portfolio built during the EBAC Full Stack Python course. It shows who I am as a Python back-end developer, the projects that best represent my work, my background, the technologies I use and a quick way to reach me.
 
-**Versão online:** https://ilucasoliveira.dev (em inglês: [/en/](https://ilucasoliveira.dev/en/))
+**Live site:** https://ilucasoliveira.dev (in English: [/en/](https://ilucasoliveira.dev/en/))
 
-## O que tem no site
+## What's on the site
 
-1. **Sobre mim:** cargo, resumo, disponibilidade e três provas clicáveis logo na primeira tela (site no ar, demonstração e testes com CI), mais os fatos rápidos que um recrutador procura.
-2. **Projetos:** três projetos pessoais em destaque, mais três projetos de back-end e, num grupo fechado, quatro projetos de front-end do curso. Cada projeto abre uma janela com capturas de tela ou diagramas, decisões técnicas, tecnologias e links. Links de APIs hospedadas no Render avisam que a primeira abertura pode demorar.
-3. **Trajetória:** experiência em qualidade de dados e formação.
-4. **Habilidades:** tecnologias agrupadas por área. Cada uma é um link para o projeto onde dá para ver o uso.
-5. **Contato:** e-mail (com botão de copiar), LinkedIn, GitHub, currículo em PDF e um formulário.
+1. **About me:** role, summary, availability and three clickable proofs on the first screen (live site, demo and tests with CI), plus the quick facts a recruiter looks for.
+2. **Projects:** four featured personal projects, three more back-end projects and, in a collapsed group, four front-end projects from the course. Each project opens a dialog with screenshots or diagrams, technical decisions, technologies and links. Links to APIs hosted on Render warn that the first load can be slow.
+3. **Background:** data quality experience and education.
+4. **Skills:** technologies grouped by area. Each one links to the project where you can see it in use.
+5. **Contact:** email (with a copy button), LinkedIn, GitHub, a PDF résumé and a form.
 
-Também tem versão em inglês, tema claro e escuro (a escolha fica salva no navegador), menu que acompanha a rolagem, menu próprio no celular, navegação completa por teclado e imagem de pré-visualização para links compartilhados.
+It also has an English version, light and dark themes (the choice is saved in the browser), a menu that follows the scroll, a dedicated mobile menu, full keyboard navigation and a preview image for shared links.
 
-## Projetos apresentados
+## Projects shown
 
-### Em destaque
+### Featured
 
-| Projeto | O que faz | Tecnologias | Links |
+| Project | What it does | Technologies | Links |
 | --- | --- | --- | --- |
-| BeyondPy | Plataforma para aprender Python fazendo, com exercícios corrigidos no próprio navegador e revisão espaçada. | Python, FastAPI, PostgreSQL, WebAssembly, Pyodide, PGlite | [Site](https://beyondpy.com) · [Vitrine do código](https://github.com/ilucasoliveira/beyondpy-showcase) |
-| MySoundPrint | Transforma o histórico do Spotify em estatísticas pessoais. | FastAPI, PostgreSQL, Redis, OAuth2, React, TypeScript | [Demo](https://mysoundprint.vercel.app/demo) · [API](https://github.com/ilucasoliveira/mysoundprint-api) · [Web](https://github.com/ilucasoliveira/mysoundprint-web) |
-| My Own BookShelf | Biblioteca pessoal full stack, com estante própria para cada conta. | FastAPI, PostgreSQL, Supabase, React, PWA, Playwright | [Site](https://my-own-bookshelf.vercel.app) · [API](https://github.com/ilucasoliveira/personal-library-api) · [Front-end](https://github.com/ilucasoliveira/personal-library-frontend) |
+| BeyondPy | A platform to learn Python by doing, with exercises graded right in the browser and spaced review. | Python, FastAPI, PostgreSQL, WebAssembly, Pyodide, PGlite | [Site](https://beyondpy.com) · [Code showcase](https://github.com/ilucasoliveira/beyondpy-showcase) |
+| MySoundPrint | Turns Spotify listening history into personal stats. | FastAPI, PostgreSQL, Redis, OAuth2, React, TypeScript | [Demo](https://mysoundprint.vercel.app/demo) · [API](https://github.com/ilucasoliveira/mysoundprint-api) · [Web](https://github.com/ilucasoliveira/mysoundprint-web) |
+| TraceVerdict | A regression harness for AI agents that use tools: it judges each run by the state left in the database, not by what the agent says it did. | Python, FastAPI, PostgreSQL, SQLite, MCP, OpenTelemetry | [Code](https://github.com/ilucasoliveira/trace-verdict) |
+| My Own BookShelf | A full stack personal library, with its own shelf for each account. | FastAPI, PostgreSQL, Supabase, React, PWA, Playwright | [Site](https://my-own-bookshelf.vercel.app) · [API](https://github.com/ilucasoliveira/personal-library-api) · [Front end](https://github.com/ilucasoliveira/personal-library-frontend) |
 
-### Mais projetos de back-end
+### More back-end projects
 
-| Projeto | O que faz | Tecnologias | Links |
+| Project | What it does | Technologies | Links |
 | --- | --- | --- | --- |
-| Pokédex API e Rota151 (projeto final EBAC) | API com CRUD, importação da PokéAPI, cache e autenticação, mais a interface que consome a API. | FastAPI, PostgreSQL, Redis, JWT, Alembic, pytest | [Rota151](https://rota151-9ykf.onrender.com) · [Código](https://github.com/ilucasoliveira/pokedex-api) |
-| Portfolio Tracker (em evolução) | API de carteira de investimentos que calcula posição, preço médio e lucro com cotações da B3. | FastAPI, SQLAlchemy async, PostgreSQL, Redis, JWT, Docker | [Documentação](https://portfolio-tracker-api-ojc3.onrender.com/docs) · [Código](https://github.com/ilucasoliveira/portfolio-tracker-api) |
-| Gerenciador de Livros (EBAC) | API que ganhou cache, filas, eventos e logs centralizados a cada módulo. | FastAPI, PostgreSQL, Redis, Celery, Kafka, ELK, Docker Compose | [Código](https://github.com/ilucasoliveira/gerenciador-de-livros-em-python) |
+| Pokédex API and Rota151 (EBAC final project) | An API with CRUD, PokéAPI import, caching and authentication, plus the interface that consumes it. | FastAPI, PostgreSQL, Redis, JWT, Alembic, pytest | [Rota151](https://rota151-9ykf.onrender.com) · [Code](https://github.com/ilucasoliveira/pokedex-api) |
+| Portfolio Tracker (in progress) | An investment portfolio API that calculates position, average price and profit with B3 quotes. | FastAPI, async SQLAlchemy, PostgreSQL, Redis, JWT, Docker | [Docs](https://portfolio-tracker-api-ojc3.onrender.com/docs) · [Code](https://github.com/ilucasoliveira/portfolio-tracker-api) |
+| Book Manager (EBAC) | An API that gained caching, queues, events and centralized logs module by module. | FastAPI, PostgreSQL, Redis, Celery, Kafka, ELK, Docker Compose | [Code](https://github.com/ilucasoliveira/book-manager-api) |
 
-### Front-end do curso EBAC
+### EBAC course front end
 
-| Projeto | O que faz | Tecnologias | Links |
+| Project | What it does | Technologies | Links |
 | --- | --- | --- | --- |
-| Mesa de Casa | Sistema de pedidos com três aplicações React montadas numa tela só. | React, Next.js, Module Federation, Webpack 5 | [Código](https://github.com/ilucasoliveira/pedidos-microfrontends) |
-| Bora | Portal de viagens com quatro destinos brasileiros. | Next.js, TypeScript, CSS Modules | [Código](https://github.com/ilucasoliveira/portal-viagens) |
-| Todo React | Lista de tarefas com filtros, contadores e barra de progresso. | React, Context API, Vitest | [Código](https://github.com/ilucasoliveira/todo-react-avancado) |
-| Diário de Bordo | Diário instalável que funciona sem internet. | JavaScript, PWA, Lighthouse | [Código](https://github.com/ilucasoliveira/diario-de-bordo-pwa) |
+| Mesa de Casa | An ordering system with three React apps assembled on one screen. | React, Next.js, Module Federation, Webpack 5 | [Code](https://github.com/ilucasoliveira/order-microfrontends) |
+| Bora | A travel portal with four Brazilian destinations. | Next.js, TypeScript, CSS Modules | [Code](https://github.com/ilucasoliveira/travel-portal-next) |
+| Todo React | A to-do list with filters, counters and a progress bar. | React, Context API, Vitest | [Code](https://github.com/ilucasoliveira/react-todo-advanced) |
+| Logbook | An installable journal that works offline. | JavaScript, PWA, Lighthouse | [Code](https://github.com/ilucasoliveira/logbook-pwa) |
 
-## Rodar localmente
+## Running locally
 
-Precisa de Node.js 22.12 ou superior e npm.
+You need Node.js 22.12 or later and npm.
 
 ```sh
 git clone https://github.com/ilucasoliveira/ilucasoliveira.dev.git
@@ -52,78 +53,78 @@ npm ci
 npm run dev
 ```
 
-Abra o endereço que o Vite mostrar, normalmente http://localhost:5173. Não há variáveis de ambiente nem serviços externos para configurar.
+Open the address Vite prints, usually http://localhost:5173. There are no environment variables or external services to set up.
 
-Para conferir o código com o ESLint:
+To check the code with ESLint:
 
 ```sh
 npm run lint
 ```
 
-Para gerar e conferir a versão de produção:
+To build and check the production version:
 
 ```sh
 npm run build
 npm run preview
 ```
 
-O build vai para a pasta `dist/`, e o preview serve essa pasta em http://localhost:4173 (a versão em inglês fica em http://localhost:4173/en/).
+The build goes to the `dist/` folder, and the preview serves that folder at http://localhost:4173 (the English version is at http://localhost:4173/en/).
 
-## Tecnologias do portfólio
+## Portfolio tech stack
 
-- React 19 e Vite 7
-- CSS Modules, um arquivo de estilo por componente
-- Ícones Lucide e fontes Manrope e JetBrains Mono servidas pelo próprio site (Fontsource)
-- ESLint, rodando no CI a cada pull request e antes de cada deploy
-- Deploy automático no GitHub Pages com GitHub Actions
+- React 19 and Vite 7
+- CSS Modules, one style file per component
+- Lucide icons and the Manrope and JetBrains Mono fonts served by the site itself (Fontsource)
+- ESLint, run in CI on every pull request and before every deploy
+- Automatic deploy on Vercel, with GitHub Actions checking every pull request
 
-## Estrutura
+## Structure
 
 ```text
 src/
-  App.jsx                 monta as cinco seções, o cabeçalho e o rodapé
-  i18n/                   idioma da página e textos fixos da interface (PT e EN)
-  global.css              fontes, cores dos temas claro e escuro, estilos base
-  data/                   todo o conteúdo do site, separado da interface
-    profile.js            dados pessoais, contatos, provas, experiência e formação
-    projects.js           projetos em destaque, de back-end e de front-end
-    skills.js             habilidades por área, cada uma ligada a um projeto
-    sections.js           ids e títulos das seções (usados no menu)
+  App.jsx                 assembles the five sections, the header and the footer
+  i18n/                   page language and fixed interface text (PT and EN)
+  global.css              fonts, light and dark theme colors, base styles
+  data/                   all the site content, kept apart from the interface
+    profile.js            personal data, contacts, proofs, experience and education
+    projects.js           featured, back-end and front-end projects
+    skills.js             skills by area, each linked to a project
+    sections.js           section ids and titles (used by the menu)
   hooks/
-    useTheme.js           tema claro ou escuro, salvo no navegador
-    useCurrentSection.js  descobre qual seção está na tela para marcar o menu
+    useTheme.js           light or dark theme, saved in the browser
+    useCurrentSection.js  finds which section is on screen to highlight the menu
   components/
-    layout/               cabeçalho com menu e rodapé
-    ui/                   peças reaproveitadas: Section, TagList, Badge
-    about/                Sobre mim e Trajetória
-    projects/             destaques, cards, grupo fechado, janela de detalhes e galeria
-    skills/               Habilidades
-    contact/              canais de contato e formulário
-en/index.html             página em inglês (mesmo código, outro <html lang>)
-public/images/            foto e imagens dos projetos
-public/og-image*.png      imagens de pré-visualização para links compartilhados
+    layout/               header with menu, and footer
+    ui/                   reusable pieces: Section, TagList, Badge
+    about/                About me and Background
+    projects/             featured, cards, collapsed group, details dialog and gallery
+    skills/               Skills
+    contact/              contact channels and form
+en/index.html             English page (same code, different <html lang>)
+public/images/            photo and project images
+public/og-image*.png      preview images for shared links
 ```
 
-Para adicionar um projeto, basta incluir um objeto em `src/data/projects.js`, com os textos em `{ pt, en }`. O card e a janela de detalhes aparecem sozinhos.
+To add a project, add an object to `src/data/projects.js`, with its text in `{ pt, en }`. The card and the details dialog appear on their own.
 
-## Versão em inglês
+## English version
 
-São duas páginas HTML (`index.html` e `en/index.html`) que carregam o mesmo React. O idioma vem do atributo `lang` da página, e os textos ficam lado a lado nos dados, como `{ pt: 'Projetos', en: 'Projects' }`. A função `localize` em `src/i18n/index.js` escolhe a língua certa. As duas páginas têm título, descrição, link canônico e `hreflang` próprios.
+There are two HTML pages (`index.html` and `en/index.html`) that load the same React app. The language comes from the page's `lang` attribute, and the text sits side by side in the data, as in `{ pt: 'Projetos', en: 'Projects' }`. The `localize` function in `src/i18n/index.js` picks the right language. Each page has its own title, description, canonical link and `hreflang`.
 
-## Formulário de contato
+## Contact form
 
-O site é estático, então o formulário não depende de servidor. Ele valida nome, e-mail e mensagem e, ao enviar, abre o aplicativo de e-mail de quem está visitando com a mensagem pronta para mim.
+The site is static, so the form doesn't depend on a server. It validates name, email and message and, on submit, opens the visitor's email app with the message ready to send to me.
 
-## Deploy na Vercel
+## Deploying on Vercel
 
-O site fica em https://ilucasoliveira.dev, na Vercel. O `vercel.json` define o build (lint e depois build, saída em `dist`), os redirecionamentos dos endereços do site antigo (`/projetos`, `/inspiracoes`, `/oficina`) e os cabeçalhos de cache e segurança. Cada push na branch `main` publica o site, e cada pull request ganha uma prévia.
+The site lives at https://ilucasoliveira.dev, on Vercel. `vercel.json` sets the build (lint, then build, output in `dist`), the redirects from the old site's addresses (`/projetos`, `/inspiracoes`, `/oficina`) and the cache and security headers. Every push to the `main` branch publishes the site, and every pull request gets a preview.
 
-O `.github/workflows/ci.yml` roda o mesmo lint e build em cada pull request, sem publicar.
+`.github/workflows/ci.yml` runs the same lint and build on each pull request, without publishing.
 
-O `vite.config.js` usa `base: './'`, então o mesmo build também funciona fora da raiz do domínio, como no GitHub Pages (`.github/workflows/deploy.yml`).
+`vite.config.js` uses `base: './'`, so the same build also works outside the domain root, as on GitHub Pages (`.github/workflows/deploy.yml`).
 
-## Créditos
+## Credits
 
-- Foto do [Rio de Janeiro, Botafogo e Pão de Açúcar](https://commons.wikimedia.org/wiki/File:Rio-panorama-Botafogo-Sugarloaf.jpg) de Acediscovery, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), usada na prévia do projeto Bora.
-- Diagramas de arquitetura e capturas de tela dos meus próprios repositórios. As imagens dos projetos de API marcadas como ilustração foram feitas a partir do código de cada projeto.
-- Ícones [Lucide](https://lucide.dev) e fontes [Manrope](https://fontsource.org/fonts/manrope) e [JetBrains Mono](https://fontsource.org/fonts/jetbrains-mono) via Fontsource.
+- Photo of [Rio de Janeiro, Botafogo and Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Rio-panorama-Botafogo-Sugarloaf.jpg) by Acediscovery, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), used in the Bora project preview.
+- Architecture diagrams and screenshots from my own repositories. API project images marked as illustrations were drawn from each project's code.
+- [Lucide](https://lucide.dev) icons and the [Manrope](https://fontsource.org/fonts/manrope) and [JetBrains Mono](https://fontsource.org/fonts/jetbrains-mono) fonts via Fontsource.
