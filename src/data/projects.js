@@ -286,7 +286,7 @@ export const projects = localize([
       },
     ],
     tags: ['FastAPI', 'PostgreSQL', 'Redis', 'Celery', 'Kafka', 'ELK', 'Docker Compose'],
-    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'gerenciador-de-livros-em-python' }],
+    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'book-manager-api' }],
     images: [
       { src: './images/projects/gerenciador-livros.svg', alt: { pt: 'Os dez containers: API, PostgreSQL, Redis, Celery, Kafka, ZooKeeper, Kafka UI, Logstash, Elasticsearch e Kibana', en: 'The ten containers: API, PostgreSQL, Redis, Celery, Kafka, ZooKeeper, Kafka UI, Logstash, Elasticsearch and Kibana' }, caption: { pt: 'Ilustração dos containers, feita a partir do docker-compose', en: 'Container illustration, drawn from the docker-compose file' } },
     ],
@@ -319,7 +319,7 @@ export const projects = localize([
       },
     ],
     tags: ['React', 'Next.js', 'Module Federation', 'Webpack 5'],
-    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'pedidos-microfrontends' }],
+    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'order-microfrontends' }],
     images: [
       { src: './images/projects/mesa-de-casa.svg', alt: { pt: 'O container na porta 3000 carrega o Cardápio (3001) e o Pedido (3002), que conversam por CustomEvent', en: 'The container on port 3000 loads the Menu (3001) and Order (3002) apps, which talk through a CustomEvent' }, caption: { pt: 'Ilustração da arquitetura, feita a partir do código', en: 'Architecture illustration, drawn from the code' } },
     ],
@@ -345,7 +345,7 @@ export const projects = localize([
       },
     ],
     tags: ['Next.js', 'TypeScript', 'CSS Modules'],
-    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'portal-viagens' }],
+    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'travel-portal-next' }],
     images: [
       { src: './images/projects/bora.webp', alt: { pt: 'Página inicial do Bora com a Baía de Guanabara e o Pão de Açúcar ao fundo', en: 'Bora home page with Guanabara Bay and Sugarloaf Mountain in the background' }, caption: { pt: 'Prévia da página inicial. Foto de Acediscovery, CC BY 4.0', en: 'Home page preview. Photo by Acediscovery, CC BY 4.0' } },
     ],
@@ -371,7 +371,7 @@ export const projects = localize([
       },
     ],
     tags: ['React', 'Context API', 'Vitest'],
-    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'todo-react-avancado' }],
+    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'react-todo-advanced' }],
     images: [
       { src: './images/projects/todo.svg', alt: { pt: 'Painel escuro do Todo React com tarefas pendentes e concluídas', en: 'Dark Todo React panel with pending and completed tasks' }, caption: { pt: 'Prévia da interface, feita a partir do código', en: 'Interface preview, drawn from the code' } },
     ],
@@ -397,7 +397,7 @@ export const projects = localize([
       },
     ],
     tags: ['JavaScript', 'PWA', 'Lighthouse'],
-    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'diario-de-bordo-pwa' }],
+    links: [{ type: 'code', label: { pt: 'Código', en: 'Code' }, href: gh + 'logbook-pwa' }],
     images: [
       { src: './images/projects/diario.svg', alt: { pt: 'Diário de Bordo com formulário de nova entrada e lista de registros', en: 'Logbook with a new-entry form and a list of records' }, caption: { pt: 'Prévia da interface, feita a partir do código', en: 'Interface preview, drawn from the code' } },
     ],
