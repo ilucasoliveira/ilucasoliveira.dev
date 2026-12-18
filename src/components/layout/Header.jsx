@@ -47,7 +47,7 @@ export default function Header() {
       onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) close() }}>
       <div className={styles.row}>
         <a href="#sobre" onClick={close} className={styles.logo} aria-label={ui.home}>
-          Lucas de Oliveira<span>.</span>
+          ilucasoliveira<span>.</span>
         </a>
         <nav id="menu" aria-label={ui.mainNav} className={open ? styles.open : undefined}>
           {sections.map(({ id, label }) => (
