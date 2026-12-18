@@ -2,7 +2,7 @@
   "name": "portfolio-full-stack-ebac",
   "private": true,
   "version": "2.0.0",
-  "description": "Portfólio de Lucas de Oliveira, desenvolvedor back-end Python júnior",
+  "description": "Portfólio de Lucas de Oliveira, desenvolvedor back-end Python",
   "type": "module",
   "engines": {
     "node": ">=22.12"

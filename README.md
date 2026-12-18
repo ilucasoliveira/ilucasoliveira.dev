@@ -1,6 +1,6 @@
 # Lucas de Oliveira | Portfólio
 
-Portfólio em React feito no curso Full Stack Python da EBAC. Mostra quem eu sou como desenvolvedor back-end Python júnior, os projetos que mais representam o meu trabalho, a minha trajetória, as tecnologias que uso e um jeito rápido de falar comigo.
+Portfólio em React feito no curso Full Stack Python da EBAC. Mostra quem eu sou como desenvolvedor back-end Python, os projetos que mais representam o meu trabalho, a minha trajetória, as tecnologias que uso e um jeito rápido de falar comigo.
 
 **Versão online:** https://ilucasoliveira.github.io/portfolio-full-stack-ebac/ (em inglês: [/en/](https://ilucasoliveira.github.io/portfolio-full-stack-ebac/en/))
 

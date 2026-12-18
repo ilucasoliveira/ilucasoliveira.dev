@@ -10,8 +10,8 @@ import styles from './Contact.module.css'
 
 const title = sections.find(section => section.id === 'contato').label
 const intro = lang === 'en'
-  ? 'I am looking for a remote junior back-end role with Python. I reply by email or LinkedIn.'
-  : 'Procuro uma vaga júnior remota de back-end com Python. Também considero estágio. Respondo por e-mail ou LinkedIn.'
+  ? 'I am looking for a remote back-end role with Python. I reply by email or LinkedIn.'
+  : 'Procuro uma vaga remota de back-end com Python. Também considero estágio. Respondo por e-mail ou LinkedIn.'
 
 const channels = [
   { label: 'E-mail', value: contacts.email, href: 'mailto:' + contacts.email, icon: Mail },

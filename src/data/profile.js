@@ -17,10 +17,10 @@ export const contacts = localize({
 
 export const profile = localize({
   name: 'Lucas de Oliveira',
-  role: { pt: 'Desenvolvedor back-end Python júnior', en: 'Junior Python back-end developer' },
+  role: { pt: 'Desenvolvedor back-end Python', en: 'Python back-end developer' },
   availability: {
-    pt: 'Disponível para vagas júnior de back-end, remoto. Também considero estágio.',
-    en: 'Open to remote junior back-end roles.',
+    pt: 'Disponível para vagas de back-end, remoto. Também considero estágio.',
+    en: 'Open to remote back-end roles.',
   },
   location: 'Barbacena, MG',
   photo: './images/lucas.webp',
