@@ -2,9 +2,7 @@
 
 Portfólio em React feito no curso Full Stack Python da EBAC. Mostra quem eu sou como desenvolvedor back-end Python, os projetos que mais representam o meu trabalho, a minha trajetória, as tecnologias que uso e um jeito rápido de falar comigo.
 
-**Versão online:** https://ilucasoliveira.github.io/portfolio-full-stack-ebac/ (em inglês: [/en/](https://ilucasoliveira.github.io/portfolio-full-stack-ebac/en/))
-
-**Site pessoal:** https://ilucasoliveira.dev
+**Versão online:** https://ilucasoliveira.dev (em inglês: [/en/](https://ilucasoliveira.dev/en/))
 
 ## O que tem no site
 
@@ -116,15 +114,13 @@ São duas páginas HTML (`index.html` e `en/index.html`) que carregam o mesmo Re
 
 O site é estático, então o formulário não depende de servidor. Ele valida nome, e-mail e mensagem e, ao enviar, abre o aplicativo de e-mail de quem está visitando com a mensagem pronta para mim.
 
-## Deploy no GitHub Pages
+## Deploy na Vercel
 
-O arquivo `.github/workflows/deploy.yml` roda o lint, gera o build e publica o site a cada push na branch `main`. O `.github/workflows/ci.yml` faz o mesmo lint e build em cada pull request, sem publicar.
+O site fica em https://ilucasoliveira.dev, na Vercel. O `vercel.json` define o build (lint e depois build, saída em `dist`), os redirecionamentos dos endereços do site antigo (`/projetos`, `/inspiracoes`, `/oficina`) e os cabeçalhos de cache e segurança. Cada push na branch `main` publica o site, e cada pull request ganha uma prévia.
 
-1. No repositório, abra **Settings > Pages**.
-2. Em **Build and deployment > Source**, escolha **GitHub Actions**.
-3. Faça o push. A aba **Actions** mostra o deploy, e o site fica em `https://ilucasoliveira.github.io/portfolio-full-stack-ebac/`.
+O `.github/workflows/ci.yml` roda o mesmo lint e build em cada pull request, sem publicar.
 
-O `vite.config.js` usa `base: './'`, então o site funciona em qualquer nome de repositório sem mudar nada.
+O `vite.config.js` usa `base: './'`, então o mesmo build também funciona fora da raiz do domínio, como no GitHub Pages (`.github/workflows/deploy.yml`).
 
 ## Créditos
 
