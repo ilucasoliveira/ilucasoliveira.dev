@@ -12,8 +12,8 @@ import styles from './Projects.module.css'
 
 const title = sections.find(section => section.id === 'projetos').label
 const intro = lang === 'en'
-  ? 'First, three personal projects, all live and documented. Then more back-end work, including my final project for the EBAC Full Stack Python course.'
-  : 'Primeiro, três projetos pessoais, todos no ar e documentados. Depois, mais projetos de back-end, incluindo o projeto final do curso Full Stack Python da EBAC.'
+  ? 'First, four personal projects, all documented and three of them live. Then more back-end work, including my final project for the EBAC Full Stack Python course.'
+  : 'Primeiro, quatro projetos pessoais, todos documentados e três deles no ar. Depois, mais projetos de back-end, incluindo o projeto final do curso Full Stack Python da EBAC.'
 
 const frontendIds = frontendProjects.map(project => 'projeto-' + project.id)
 const currentHash = () => decodeURIComponent(window.location.hash.slice(1))
