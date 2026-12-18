@@ -1,4 +1,5 @@
 # Publica o portfólio no GitHub Pages a cada push na branch main.
+# O lint roda antes do build: se ele falhar, nada é publicado.
 # Antes do primeiro deploy: Settings > Pages > Source: GitHub Actions.
 name: Deploy no GitHub Pages
 
@@ -26,6 +27,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm run lint
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
