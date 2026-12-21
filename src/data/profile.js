@@ -22,7 +22,7 @@ export const profile = localize({
     pt: 'Disponível para vagas de back-end, remoto. Também considero estágio.',
     en: 'Open to remote back-end roles.',
   },
-  location: 'Barbacena, MG',
+  location: 'Belo Horizonte, MG',
   photo: './images/lucas.webp',
   summary: {
     pt: 'Construo APIs em Python com FastAPI, PostgreSQL e Redis, com testes e deploy automatizado. Passei quase 5 anos garantindo que dados chegassem certos. Agora construo as APIs que recebem esses dados.',
