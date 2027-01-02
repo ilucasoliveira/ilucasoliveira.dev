@@ -124,7 +124,7 @@ export const projects = localize([
     metrics: [
       { value: '40', label: { pt: 'cenários com falhas injetadas', en: 'scenarios with injected faults' } },
       { value: '5', label: { pt: 'invariantes verificados no banco', en: 'invariants checked in the database' } },
-      { value: '500', label: { pt: 'testes automatizados', en: 'automated tests' } },
+      { value: '500+', label: { pt: 'testes automatizados', en: 'automated tests' } },
     ],
     metricsDate: { pt: 'Números de dez/2026.', en: 'Numbers as of Dec 2026.' },
     decisions: [
